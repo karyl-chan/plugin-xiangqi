@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/karyl-chan/plugin-xiangqi/compare/v0.2.0...v0.2.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([7fef30f](https://github.com/karyl-chan/plugin-xiangqi/commit/7fef30fee4055fbee92420d3cc38e5ed997b8620))
+* **deps:** bump vite to 6.4.6 for CVE-2026-140097 ([36e996a](https://github.com/karyl-chan/plugin-xiangqi/commit/36e996a4dc8c2bc8d48d26a8a84ffa44cdbe4a2a))
+
 ## [0.2.0](https://github.com/karyl-chan/plugin-xiangqi/compare/v0.1.0...v0.2.0) (2026-10-25)
 
 
